@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Manage students</h1>
+        <hr style="border-style: dashed;">
+        
+       
+        <?php
+        $server="localhost";
+        $user="root";
+        $pass="";
+        $database="student";
+        $con = mysqli_connect($server,$user,$pass,$database)
+        or die(mysqli_connect_error());
+        $res=mysqli_connect($con,"SELECT * FROM student")
+        or die(mysqli_connect_error());
+        while($row = mysqli_fetch_array($res,MYSQL_ASSOC)){
+            echo "ID:".$rew["id"]."-" ;
+        echo "NAME:".$rew["name"]."-" ;
+        echo "AGE:".$rew["age"];
+        echo "<br>";
+        }
+        ?>
+        <hr style="border-style: dashed;">
+        <h2>Delete one student</h2>
+        <form method="post" action="manage.php">
+        <p>Enter the id 
+            <input type="number" name="IDSTD">  </p>
+<p>
+     <input type="submit" value="Delete"> 
+</p>
+<a href="index1.html">Home</a> 
+    </form><br><br>
+    <?php
+    $stuID=$_POST[IDSTD];
+    $query="DELETE FROM student WHERE id=$stuID";
+    mysqli_query($con,$query)
+    or die(mysqli_connect_error());
+    echo "student that has id $stuID has been deleted";
+    ?>
+    </body>
+</html>

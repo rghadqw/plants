@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>formvalidation</head>
+    <body>
+        <h1>form validation example</h1>
+        <form method="post" name="forn" onsubmit="forn()">
+<p style="color: red;"> * required field</p>
+<p>name:
+    <input name="user" type="text" required><span style="color: red;" id="Uerror">*</span>
+</p>
+<p>Email:
+    <input name="email" type="text" required><span style="color: red;" id="Eerror">*</span>
+
+</p>
+<p>website :
+
+    <input name="web" type="url" >
+ 
+</p>
+<p > 
+    comment:
+    <label>
+        <textarea name="comm" row="5" cols="40"></textarea>
+    </label>
+</p>
+<p>gender:
+    <label>
+        <input name="gender" type="radio" value="famale" required>
+        female
+    </label>
+    <label>
+        <input name="gender" type="radio" value="male" required>
+        male
+    </label>
+    <label>
+        <input name="gender" type="radio" value="other" required>
+        other
+    </label><span style="color: red;"> *</span>
+</p>
+<input type="submit" name="submit" value="submit">
+        </form>
+        if(name==""){
+            Uerror.innerHTML="name is requied";
+        valid = false}
+        <script>
+function form(){
+    var name=document.forms["forn"]["user"].values;
+    var email=document.forms["forn"]["email"].values;
+    var gender=document.forms["forn"]["gender"].values;
+Uerror.innerHTML="";
+Eerror.innerHTML="";
+Gerror.innerHTML="";
+valid = true;
+if(name==""){
+    Uerror.innerHTML="name is requied";
+valid = false}
+if(email==""){
+    Eerror.innerHTML="email is requied";
+valid = false}
+if(gender==""){
+    Gerror.innerHTML="gender is requied";
+valid = false}
+return
+}
+
+
+
+        </script>
+    </body>
+</html>

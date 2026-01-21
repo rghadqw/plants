@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Plant web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="back">
+  <header>
+    <h1 style="text-align: center;">Welcome to our web </h1> <br>
+    <nav>
+      <ul class="center">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="plant.html">Plants</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h2>Discover the Beauty of Nature</h2>
+      <p>Transform your mind with our information about plants.</p>
+      <a href="plant.html" class="btn btn-primary">learn Now</a>
+        <img src="https://nabataty.com/plants/wp-content/uploads/2014/07/plants-care1.jpg" alt="plant"width="700" height="500">
+        <h3 id="location">BEST STORES</h3>
+        <button type="button" onclick="placeU()"  class="btn btn-primary"> UNAIZAH</button>
+        <button type="button" onclick="placeB()"  class="btn btn-primary"> BURAYDAH</button>
+
+
+       </section>
+   
+  </main>
+  <script>
+    function placeU() {
+        var onaizah=document.getElementById("location").innerHTML="PLANT HOUSE STORE / INSTEGRAM: bytnabta";
+    }
+    function placeB() {
+        var bur=document.getElementById("location").innerHTML="ATIYAH PLANTS STORE / INSTEGRAM: atiyahplants";
+
+
+    }
+
+  </script>
+  <footer>
+    
+    <p>&copy; 2024 Plant Web. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset=utf-8 />
+<title>JavaScript program to calculate multiplication and division of two
+numbers </title>
+<style type="text/css">
+body { font-family: Arial;
+margin: 50px;}
+</style>
+</head>
+<body>
+<form methon="post" >
+1st Number : <input type="text" id="firstNumber" /><br><br>
+2nd Number: <input type="text" id="secondNumber" /><br><br>
+<input type="button" onClick="multiplyBy()" Value="Multiply" />
+<input type="button" onClick="divideBy()" Value="Divide" />
+</form>
+<p>The Result is : <br><br>
+    <span id="result">
+        <?php
+        if (isset($_POST['multiply'])) {
+            $num1 = $_POST['firstNumber'];
+            $num2 = $_POST['secondNumber'];
+            $result = $num1 * $num2;
+            echo $result;
+        } elseif (isset($_POST['divide'])) {
+            $num1 = $_POST['firstNumber'];
+            $num2 = $_POST['secondNumber'];
+            $result = $num1 / $num2;
+            echo $result;
+        }
+        ?>
+    </span>
+
+</body>
+</html>
+<?php
+$one=$_POST["firstNumber"]
+?>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<head>
+   
+</head>
+<html>
+    <body>
+<h1>Add new student</h1>
+<form method="post" action="student2.php" >
+<p>
+    Enter your name:
+    <input type="text" name="name">
+</p>
+<p>
+    Enter your age:
+    <input type="text" name="age">
+</p>
+<input type="submit" value="submit"> 
+</form><br> <br>
+<?php
+$server="localhost";
+$user="root";
+$pass="";
+$database="student";
+$con = mysqli_connect($server,$user,$pass,$database)
+or die(mysqli_connect_error());
+echo "Connected to MySQL<br/>";
+$query "INSERT INTO student (nane, age) VALUES (' ".$_POST["studentName"]. " ', '" .$_POST["studentAge"]. " ')";
+mysqli query($con, $query)
+or die(mysq1i connect_error());
+echo "Data is successfully inserted"
+?>
+
+
+<a href="index1.html">Home</a> 
+    </body>
+</html>
